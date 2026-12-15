@@ -168,7 +168,7 @@ main nav a:focus {
 
 main nav[aria-label="Product Categories"] {
     background-color: white;
-    border: 6px double var(--peach);
+    border: 7px double var(--peach);
     border-radius: 15px;
     padding: 10px;
     margin-bottom: 0px;
