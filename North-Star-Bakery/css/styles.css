@@ -187,8 +187,12 @@ main nav[aria-label="Product Categories"] ul {
 /* AUDIO PLAYER */
 
 audio {
+    display: block;
     width: 100%;
-    margin: 10px 0;
+    max-width: 100%;
+    margin: 20px 0;
+    position: relative;
+    z-index: 1;
 }
 
 /* CONTACT FORMS */
