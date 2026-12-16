@@ -114,11 +114,8 @@ picture img {
 }
 
 figure {
-    display: flow-root;
-    position: relative;
-    margin: 35px auto 25px;
+    margin: 25px auto;
     text-align: center;
-    clear: both;
 }
 
 figure img {
@@ -188,12 +185,14 @@ main nav[aria-label="Product Categories"] ul {
 }
 
 /* AUDIO PLAYER */
-
 audio {
     display: block;
     width: 100%;
     max-width: 100%;
-    margin: 20px 0;
+    height: 80px;
+    min-height: 70px;
+    margin: 20px 0 50px;
+    box-sizing: border-box;
 }
 
 /* CONTACT FORMS */
